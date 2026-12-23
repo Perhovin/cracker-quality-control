@@ -150,7 +150,7 @@ Tips: use one fixed camera and the same setup for training and checking, a plain
 
 ## License and credits
 
-- Code: [MIT](LICENSE). Photos and the trained model in Releases: free to use for learning and research.
+- Code and trained model: [MIT](LICENSE). Photos: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Both are also on Hugging Face: [model](https://huggingface.co/Perhovin/cracker-quality-control-resnet18), [photos](https://huggingface.co/datasets/Perhovin/cracker-quality-control).
 - ResNet: K. He, X. Zhang, S. Ren, J. Sun, *Deep Residual Learning for Image Recognition*, CVPR 2016.
 - The MVTec AD support comes from the previous project. That dataset is licensed under CC BY-NC-SA 4.0 and is not included here.
 
